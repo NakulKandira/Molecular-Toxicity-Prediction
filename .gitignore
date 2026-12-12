@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.ipynb_checkpoints/
+tempCodeRunnerFile.py
+
+train.csv
+valid.csv
+test.csv
+X_*_processed.csv
+y_*_processed.csv
